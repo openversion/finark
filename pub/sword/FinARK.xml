@@ -4,7 +4,7 @@
   <header>
     <work osisWork="FinARK">
       <title>Pyhä Raamattu</title>
-      <date event="eversion" type="ISO">2026.12.03T18.30.58</date>
+      <date event="eversion" type="ISO">2026.12.04T06.44.02</date>
       <publisher>Seutulan Betania-seurakunta</publisher>
       <type type="OSIS">Bible</type>
       <identifier type="OSIS">Bible.fi.FinARK</identifier>
@@ -122145,7 +122145,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Matt.11.10">
-            Sillä tämä on se, josta on kirjoitettu: 'Katso, minä lähetän enkelini sinun edelläsi, ja hän valmistaa tiesi sinun eteesi.'
+            Sillä tämä on se, josta on kirjoitettu: 'Katso, minä lähetän sanansaattajani sinun edelläsi, ja hän valmistaa tiesi sinun eteesi.'
           </verse>
           
 
