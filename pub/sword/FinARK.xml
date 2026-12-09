@@ -4,7 +4,7 @@
   <header>
     <work osisWork="FinARK">
       <title>Pyhä Raamattu</title>
-      <date event="eversion" type="ISO">2026.12.09T16.49.03</date>
+      <date event="eversion" type="ISO">2026.12.09T19.15.49</date>
       <publisher>Seutulan Betania-seurakunta</publisher>
       <type type="OSIS">Bible</type>
       <identifier type="OSIS">Bible.fi.FinARK</identifier>
@@ -674,12 +674,12 @@
           
         </p>        <p>
           <verse osisID="Gen.5.21">
-            Kun Hanok oli kuudenkymmenenviiden vuoden vanha, syntyi hänelle Metusalah.
+            Kun Hanok oli kuudenkymmenenviiden vuoden vanha, syntyi hänelle Metuselah.
           </verse>
           
 
           <verse osisID="Gen.5.22">
-            Ja Hanok vaelsi Metusalahin syntymän jälkeen Jumalan yhteydessä kolmesataa vuotta, ja hänelle syntyi poikia ja tyttäriä.
+            Ja Hanok vaelsi Metuselahin syntymän jälkeen Jumalan yhteydessä kolmesataa vuotta, ja hänelle syntyi poikia ja tyttäriä.
           </verse>
           
 
@@ -694,17 +694,17 @@
           
         </p>        <p>
           <verse osisID="Gen.5.25">
-            Kun Metusalah oli sadankahdeksankymmenenseitsemän vuoden vanha, syntyi hänelle Lemek.
+            Kun Metuselah oli sadankahdeksankymmenenseitsemän vuoden vanha, syntyi hänelle Lemek.
           </verse>
           
 
           <verse osisID="Gen.5.26">
-            Ja Metusalah eli Lemekin syntymän jälkeen seitsemänsataakahdeksankymmentäkaksi vuotta, ja hänelle syntyi poikia ja tyttäriä.
+            Ja Metuselah eli Lemekin syntymän jälkeen seitsemänsataakahdeksankymmentäkaksi vuotta, ja hänelle syntyi poikia ja tyttäriä.
           </verse>
           
 
           <verse osisID="Gen.5.27">
-            Niin oli Metusalahin koko elinaika yhdeksänsataakuusikymmentäyhdeksän vuotta; sitten hän kuoli.
+            Niin oli Metuselahin koko elinaika yhdeksänsataakuusikymmentäyhdeksän vuotta; sitten hän kuoli.
           </verse>
           
         </p>        <p>
@@ -18675,7 +18675,7 @@
           
         </p>        <p>
           <verse osisID="Num.1.8">
-            Isaskarista Netanel, Suuarin poika;
+            Isaskarista Netanel, Suarin poika;
           </verse>
           
         </p>        <p>
@@ -18935,7 +18935,7 @@
           
         </p>        <p>
           <verse osisID="Num.2.5">
-            Hänen viereensä leiriytyköön Isaskarin heimo, ja Isaskarin jälkeläisten päämiehenä olkoon Netanel, Suuarin poika;
+            Hänen viereensä leiriytyköön Isaskarin heimo, ja Isaskarin jälkeläisten päämiehenä olkoon Netanel, Suarin poika;
           </verse>
           
 
@@ -19985,7 +19985,7 @@
           
         </p>        <p>
           <verse osisID="Num.7.18">
-            Toisena päivänä Netanel, Suuarin poika, Isaskarin ruhtinas, toi uhrilahjansa.
+            Toisena päivänä Netanel, Suarin poika, Isaskarin ruhtinas, toi uhrilahjansa.
           </verse>
           
         </p>        <p>
@@ -20010,7 +20010,7 @@
           
         </p>        <p>
           <verse osisID="Num.7.23">
-            ja yhteysuhriksi kaksi nautaa, viisi pässiä, viisi vuohipukkia ja viisi vuoden vanhaa karitsaa. Tämä oli Netanelin, Suuarin pojan, uhrilahja.
+            ja yhteysuhriksi kaksi nautaa, viisi pässiä, viisi vuohipukkia ja viisi vuoden vanhaa karitsaa. Tämä oli Netanelin, Suarin pojan, uhrilahja.
           </verse>
           
         </p>        <p>
@@ -20675,7 +20675,7 @@
           
 
           <verse osisID="Num.10.15">
-            Ja Isaskarin jälkeläisten heimo-osastoa johti Netanel, Suuarin poika.
+            Ja Isaskarin jälkeläisten heimo-osastoa johti Netanel, Suarin poika.
           </verse>
           
 
@@ -22530,7 +22530,7 @@
           
         </p>        <p>
           <verse osisID="Num.21.23">
-            Mutta Sihon ei sallinut Israelin kulkea alueensa läpi, vaan kokosi kaiken väkensä ja lähti Israelia vastaan erämaahan. Ja kun hän oli tullut Jahasaan, ryhtyi hän taisteluun Israelia vastaan.
+            Mutta Sihon ei sallinut Israelin kulkea alueensa läpi, vaan kokosi kaiken väkensä ja lähti Israelia vastaan erämaahan. Ja kun hän oli tullut Jahasiin, ryhtyi hän taisteluun Israelia vastaan.
           </verse>
           
 
@@ -24375,7 +24375,7 @@
           
 
           <verse osisID="Num.32.3">
-            "Atarot, Dibon, Jaeser, Nimra, Hesbon, Elale, Sebam, Nebo ja Beon,
+            "Atarot, Dibon, Jaeser, Nimra, Hesbon, Eleale, Sebam, Nebo ja Beon,
           </verse>
           
 
@@ -24545,7 +24545,7 @@
           
 
           <verse osisID="Num.32.37">
-            Ja ruubenilaiset rakensivat Hesbonin, Elalen ja Kirjataimin,
+            Ja ruubenilaiset rakensivat Hesbonin, Elealen ja Kirjataimin,
           </verse>
           
 
@@ -25652,7 +25652,7 @@
           
 
           <verse osisID="Deut.2.32">
-            Niin Sihon ja kaikki hänen sotaväkensä lähti Jahasaan taistelemaan meitä vastaan.
+            Niin Sihon ja kaikki hänen sotaväkensä lähti Jahasiin taistelemaan meitä vastaan.
           </verse>
           
 
@@ -32894,7 +32894,7 @@
           
 
           <verse osisID="Josh.19.46">
-            Mee-Jarkon ja Rakkon, sekä Jaafoon päin oleva alue.
+            Mee-Jarkon ja Rakkon, sekä Jafoon päin oleva alue.
           </verse>
           
 
@@ -33154,7 +33154,7 @@
           
 
           <verse osisID="Josh.21.36">
-            ja Ruubenin heimolta Beserin laidunmaineen, Jahasan laidunmaineen,
+            ja Ruubenin heimolta Beserin laidunmaineen, Jahas laidunmaineen,
           </verse>
           
 
@@ -35386,7 +35386,7 @@
           
 
           <verse osisID="Judg.11.20">
-            Mutta Sihon ei uskonut Israelia, niin että olisi sallinut sen kulkea alueensa läpi, vaan Sihon kokosi kaiken väkensä, ja he leiriytyivät Jahasaan, ja hän ryhtyi taisteluun Israelia vastaan.
+            Mutta Sihon ei uskonut Israelia, niin että olisi sallinut sen kulkea alueensa läpi, vaan Sihon kokosi kaiken väkensä, ja he leiriytyivät Jahasiin, ja hän ryhtyi taisteluun Israelia vastaan.
           </verse>
           
 
@@ -38715,7 +38715,7 @@
           
 
           <verse osisID="1Sam.13.2">
-            kun Saul valitsi itselleen kolmetuhatta miestä Israelista, ja näistä oli kaksituhatta Saulin kanssa Mikmaassa ja Betelin vuoristossa, ja tuhat Jonatanin kanssa Benjaminin Gibeassa. Mutta muun väen hän oli päästänyt menemään, kunkin majalleen.
+            kun Saul valitsi itselleen kolmetuhatta miestä Israelista, ja näistä oli kaksituhatta Saulin kanssa Mikmasissa ja Betelin vuoristossa, ja tuhat Jonatanin kanssa Benjaminin Gibeassa. Mutta muun väen hän oli päästänyt menemään, kunkin majalleen.
           </verse>
           
 
@@ -38730,7 +38730,7 @@
           
 
           <verse osisID="1Sam.13.5">
-            Sillä filistealaiset olivat kokoontuneet sotimaan Israelia vastaan: kolmetkymmenettuhannet sotavaunut, kuusituhatta ratsumiestä ja muuta väkeä niin paljon kuin hiekkaa meren rannalla; ja he tulivat ylös ja leiriytyivät Mikmaaseen, vastapäätä Bet-Avenia.
+            Sillä filistealaiset olivat kokoontuneet sotimaan Israelia vastaan: kolmetkymmenettuhannet sotavaunut, kuusituhatta ratsumiestä ja muuta väkeä niin paljon kuin hiekkaa meren rannalla; ja he tulivat ylös ja leiriytyivät Mikmasiin, vastapäätä Bet-Avenia.
           </verse>
           
 
@@ -38760,7 +38760,7 @@
           
         </p>        <p>
           <verse osisID="1Sam.13.11">
-            Mutta Samuel sanoi: "Mitä olet tehnyt?" Saul vastasi: "Kun näin, että kansa hajaantui pois minun luotani etkä sinä tullut määrättynä aikana, vaikka filistealaiset olivat kokoontuneet Mikmaaseen,
+            Mutta Samuel sanoi: "Mitä olet tehnyt?" Saul vastasi: "Kun näin, että kansa hajaantui pois minun luotani etkä sinä tullut määrättynä aikana, vaikka filistealaiset olivat kokoontuneet Mikmasiin,
           </verse>
           
 
@@ -38785,7 +38785,7 @@
           
 
           <verse osisID="1Sam.13.16">
-            Ja Saul ja hänen poikansa Jonatan sekä väki, joka oli heidän kanssaan, jäivät Benjaminin Gebaan, mutta filistealaiset olivat leiriytyneet Mikmaaseen.
+            Ja Saul ja hänen poikansa Jonatan sekä väki, joka oli heidän kanssaan, jäivät Benjaminin Gebaan, mutta filistealaiset olivat leiriytyneet Mikmasiin.
           </verse>
           
 
@@ -38820,7 +38820,7 @@
           
 
           <verse osisID="1Sam.13.23">
-            Mutta filistealaisten vartiosto lähti Mikmaan solatielle.
+            Mutta filistealaisten vartiosto lähti Mikmasin solatielle.
           </verse>
           
         </p>
@@ -38850,7 +38850,7 @@
           
 
           <verse osisID="1Sam.14.5">
-            Toinen kallionkieleke on kuin pylväs, pohjoisen puolella, Mikmaaseen päin, toinen on etelän puolella, Gebaan päin.
+            Toinen kallionkieleke on kuin pylväs, pohjoisen puolella, Mikmasiin päin, toinen on etelän puolella, Gebaan päin.
           </verse>
           
 
@@ -38980,7 +38980,7 @@
           
 
           <verse osisID="1Sam.14.31">
-            Ja he voittivat sinä päivänä filistealaiset ja ajoivat heitä takaa Mikmaasta Aijaloniin asti; ja väki oli kovin näännyksissä.
+            Ja he voittivat sinä päivänä filistealaiset ja ajoivat heitä takaa Mikmasista Aijaloniin asti; ja väki oli kovin näännyksissä.
           </verse>
           
 
@@ -47079,7 +47079,7 @@
           
 
           <verse osisID="1Kgs.10.28">
-            Ja hevoset, mitä Salomolla oli, tuotiin Egyptistä ja Kuvesta. Kuninkaan kauppiaat noutivat niitä Kuvesta maksua vastaan.
+            Ja hevoset, mitä Salomolla oli, tuotiin Egyptistä ja Kueesta. Kuninkaan kauppiaat noutivat niitä Kueesta maksua vastaan.
           </verse>
           
 
@@ -53013,7 +53013,7 @@
           
 
           <verse osisID="1Chr.1.3">
-            Hanok, Metusalah, Lemek,
+            Hanok, Metuselah, Lemek,
           </verse>
           
 
@@ -54423,7 +54423,7 @@
           
 
           <verse osisID="1Chr.6.78">
-            ja tuolta puolelta Jerikon Jordanin, Jordanista auringonnousuun päin, Ruubenin heimolta Beserin laidunmaineen erämaasta, Jahasan laidunmaineen,
+            ja tuolta puolelta Jerikon Jordanin, Jordanista auringonnousuun päin, Ruubenin heimolta Beserin laidunmaineen erämaasta, Jahas laidunmaineen,
           </verse>
           
 
@@ -57935,7 +57935,7 @@
           
 
           <verse osisID="2Chr.1.16">
-            Ja hevoset, mitä Salomolla oli, tuotiin Egyptistä ja Kuvesta; kuninkaan kauppiaat noutivat niitä Kuvesta maksua vastaan.
+            Ja hevoset, mitä Salomolla oli, tuotiin Egyptistä ja Kueesta. Kuninkaan kauppiaat noutivat niitä Kueesta maksua vastaan.
           </verse>
           
 
@@ -58025,7 +58025,7 @@
           
 
           <verse osisID="2Chr.2.16">
-            Silloin me hakkaamme puita Libanonilta niin paljon, kuin sinä tarvitset, ja me kuljetamme ne lautoissa meritse sinulle Jaafoon. Toimita sinä ne sitten ylös Jerusalemiin."
+            Silloin me hakkaamme puita Libanonilta niin paljon, kuin sinä tarvitset, ja me kuljetamme ne lautoissa meritse sinulle Jafoon. Toimita sinä ne sitten ylös Jerusalemiin."
           </verse>
           
         </p>        <p>
@@ -62342,7 +62342,7 @@
           
 
           <verse osisID="Ezra.2.27">
-            Mikmaan miehiä satakaksikymmentäkaksi;
+            Mikmasin miehiä satakaksikymmentäkaksi;
           </verse>
           
 
@@ -62597,7 +62597,7 @@
           
 
           <verse osisID="Ezra.3.7">
-            Ja he antoivat rahaa kivenhakkaajille ja puusepille sekä ruoka- ja juomatavaroita ja öljyä sidonilaisille ja tyroslaisille, että nämä kuljettaisivat setripuita Libanonilta meritse Jaafoon, sen valtuuden nojalla, jonka Koores, Persian kuningas, oli heille antanut.
+            Ja he antoivat rahaa kivenhakkaajille ja puusepille sekä ruoka- ja juomatavaroita ja öljyä sidonilaisille ja tyroslaisille, että nämä kuljettaisivat setripuita Libanonilta meritse Jafoon, sen valtuuden nojalla, jonka Koores, Persian kuningas, oli heille antanut.
           </verse>
           
         </p>        <p>
@@ -62772,7 +62772,7 @@
           
 
           <verse osisID="Ezra.5.3">
-            Siihen aikaan tulivat heidän luokseen Tattenai, Eufrat-virran tämänpuoleisen maan käskynhaltija, ja Setar-Boosenai sekä heidän virkatoverinsa ja sanoivat heille näin: "Kuka on käskenyt teitä rakentamaan tätä temppeliä ja panemaan kuntoon tätä muuria?"
+            Siihen aikaan tulivat heidän luokseen Tattenai, Eufrat-virran tämänpuoleisen maan käskynhaltija, ja Setar-Bosenai sekä heidän virkatoverinsa ja sanoivat heille näin: "Kuka on käskenyt teitä rakentamaan tätä temppeliä ja panemaan kuntoon tätä muuria?"
           </verse>
           
 
@@ -62787,7 +62787,7 @@
           
         </p>        <p>
           <verse osisID="Ezra.5.6">
-            Jäljennös kirjeestä, jonka Tattenai, Eufrat-virran tämänpuoleisen maan käskynhaltija, ja Setar-Boosenai sekä tämän virkatoverit, ne afarsakilaiset, jotka olivat tällä puolella Eufrat-virran, lähettivät kuningas Dareiokselle;
+            Jäljennös kirjeestä, jonka Tattenai, Eufrat-virran tämänpuoleisen maan käskynhaltija, ja Setar-Bosenai sekä tämän virkatoverit, ne afarsakilaiset, jotka olivat tällä puolella Eufrat-virran, lähettivät kuningas Dareiokselle;
           </verse>
           
         </p>        <p>
@@ -62877,7 +62877,7 @@
           
 
           <verse osisID="Ezra.6.6">
-            – "Täten on sinun, Tattenai, joka olet Eufrat-virran tuonpuoleisen maan käskynhaltija, sinun, Setar-Boosenai, ja teidän virkatoverienne, niiden afarsakilaisten, jotka ovat tuolla puolella Eufrat-virran, pysyttävä siitä erillänne.
+            – "Täten on sinun, Tattenai, joka olet Eufrat-virran tuonpuoleisen maan käskynhaltija, sinun, Setar-Bosenai, ja teidän virkatoverienne, niiden afarsakilaisten, jotka ovat tuolla puolella Eufrat-virran, pysyttävä siitä erillänne.
           </verse>
           
 
@@ -62912,7 +62912,7 @@
           
         </p>        <p>
           <verse osisID="Ezra.6.13">
-            Silloin Tattenai, Eufrat-virran tämänpuoleisen maan käskynhaltija, Setar-Boosenai ja heidän virkatoverinsa täyttivät tarkoin käskyn, jonka kuningas Dareios oli heille lähettänyt.
+            Silloin Tattenai, Eufrat-virran tämänpuoleisen maan käskynhaltija, Setar-Bosenai ja heidän virkatoverinsa täyttivät tarkoin käskyn, jonka kuningas Dareios oli heille lähettänyt.
           </verse>
           
         </p>        <p>
@@ -64404,7 +64404,7 @@
           
 
           <verse osisID="Neh.7.31">
-            Mikmaan miehiä satakaksikymmentäkaksi;
+            Mikmasin miehiä satakaksikymmentäkaksi;
           </verse>
           
 
@@ -65264,7 +65264,7 @@
           
 
           <verse osisID="Neh.11.31">
-            Benjaminilaiset asuivat, Gebasta alkaen, Mikmaassa, Aijassa, Betelissä ja sen tytärkaupungeissa,
+            Benjaminilaiset asuivat, Gebasta alkaen, Mikmasissa, Aijassa, Betelissä ja sen tytärkaupungeissa,
           </verse>
           
 
@@ -66753,7 +66753,7 @@
           
 
           <verse osisID="Job.2.11">
-            Kun Jobin kolme ystävää kuuli kaiken onnettomuuden, joka häntä oli kohdannut, tulivat he kukin kotipaikastaan: temanilainen Elifas, suahilainen Bildad ja naemalainen Sofar; ja he sopivat keskenään ja menivät surkuttelemaan ja lohduttamaan häntä.
+            Kun Jobin kolme ystävää kuuli kaiken onnettomuuden, joka häntä oli kohdannut, tulivat he kukin kotipaikastaan: temanilainen Elifas, suahilainen Bildad ja naamalainen Sofar; ja he sopivat keskenään ja menivät surkuttelemaan ja lohduttamaan häntä.
           </verse>
           
 
@@ -67833,7 +67833,7 @@
         <p>
           
           <verse osisID="Job.11.1">
-            Sitten naemalainen Sofar lausui ja sanoi:
+            Sitten naamalainen Sofar lausui ja sanoi:
           </verse>
           
         </p>        <p>
@@ -68968,7 +68968,7 @@
         <p>
           
           <verse osisID="Job.20.1">
-            Naemalainen Sofar lausui ja sanoi:
+            Naamalainen Sofar lausui ja sanoi:
           </verse>
           
         </p>        <p>
@@ -72098,7 +72098,7 @@
           
         </p>        <p>
           <verse osisID="Job.42.9">
-            Niin temanilainen Elifas, suahilainen Bildad ja naemalainen Sofar menivät ja tekivät, niin kuin Herra oli heille puhunut; ja Herra teki Jobille mieliksi.
+            Niin temanilainen Elifas, suahilainen Bildad ja naamalainen Sofar menivät ja tekivät, niin kuin Herra oli heille puhunut; ja Herra teki Jobille mieliksi.
           </verse>
           
         </p>        <p>
@@ -92898,7 +92898,7 @@
           
         </p>        <p>
           <verse osisID="Isa.10.28">
-            Hän tulee Aijatiin, kulkee Migronin kautta, jättää kuormastonsa Mikmaaseen;
+            Hän tulee Aijatiin, kulkee Migronin kautta, jättää kuormastonsa Mikmasiin;
           </verse>
           
 
@@ -93353,7 +93353,7 @@
           
 
           <verse osisID="Isa.15.4">
-            Hesbon ja Elale huutavat; Jahasaan asti kuuluu niiden parku. Siksi Moabin varustetut miehet vaikeroivat, sen sielu vapisee.
+            Hesbon ja Eleale huutavat; Jahasiin asti kuuluu niiden parku. Siksi Moabin varustetut miehet vaikeroivat, sen sielu vapisee.
           </verse>
           
 
@@ -93428,7 +93428,7 @@
           
 
           <verse osisID="Isa.16.9">
-            Siksi minä itken Jaeserin kanssa, itken Sibman viiniköynnöksiä, kastelen kyyneleilläni sinua, Hesbon, ja sinua, Elale, sillä hedelmän- ja viininkorjuun keskeen on kajahtanut sotahuuto.
+            Siksi minä itken Jaeserin kanssa, itken Sibman viiniköynnöksiä, kastelen kyyneleilläni sinua, Hesbon, ja sinua, Eleale, sillä hedelmän- ja viininkorjuun keskeen on kajahtanut sotahuuto.
           </verse>
           
 
@@ -98705,7 +98705,7 @@
           
 
           <verse osisID="Jer.2.16">
-            Myös nofilaiset ja tahpanheelaiset pitivät sinun päälakeasi laitumenaan.
+            Myös nofilaiset ja tahpanhesilaiset pitivät sinun päälakeasi laitumenaan.
           </verse>
           
 
@@ -104025,17 +104025,17 @@
           
 
           <verse osisID="Jer.43.7">
-            Ja he menivät Egyptin maahan, sillä he eivät kuulleet Herran ääntä. Ja niin he tulivat Tahpanheeseen.
+            Ja he menivät Egyptin maahan, sillä he eivät kuulleet Herran ääntä. Ja niin he tulivat Tahpanhesiin.
           </verse>
           
         </p>        <p>
           <verse osisID="Jer.43.8">
-            Ja tämä Herran sana tuli Jeremialle Tahpanheessa:
+            Ja tämä Herran sana tuli Jeremialle Tahpanhesissa:
           </verse>
           
 
           <verse osisID="Jer.43.9">
-            "Ota käsiisi suuria kiviä ja kätke ne muurilaastiin, tiilikivipenkereeseen, joka on faraon linnan oven edustalla Tahpanheessa, juutalaisten miesten nähden.
+            "Ota käsiisi suuria kiviä ja kätke ne muurilaastiin, tiilikivipenkereeseen, joka on faraon linnan oven edustalla Tahpanhesissa, juutalaisten miesten nähden.
           </verse>
           
 
@@ -104065,7 +104065,7 @@
         <p>
           
           <verse osisID="Jer.44.1">
-            Sana, joka tuli Jeremialle kaikkia niitä juutalaisia vastaan, jotka asuivat Egyptin maassa, asuivat Migdolissa, Tahpanheessa, Nofissa ja Patroksen maakunnassa; se kuului:
+            Sana, joka tuli Jeremialle kaikkia niitä juutalaisia vastaan, jotka asuivat Egyptin maassa, asuivat Migdolissa, Tahpanhesissa, Nofissa ja Patroksen maakunnassa; se kuului:
           </verse>
           
 
@@ -104315,7 +104315,7 @@
           
 
           <verse osisID="Jer.46.14">
-            "Julistakaa Egyptissä ja kuuluttakaa Migdolissa, kuuluttakaa Nofissa ja Tahpanheessa, ja sanokaa: 'Astu esiin, ole valmis, sillä miekka syö sinun ympärilläsi.'
+            "Julistakaa Egyptissä ja kuuluttakaa Migdolissa, kuuluttakaa Nofissa ja Tahpanhesissa, ja sanokaa: 'Astu esiin, ole valmis, sillä miekka syö sinun ympärilläsi.'
           </verse>
           
 
@@ -104535,7 +104535,7 @@
           
 
           <verse osisID="Jer.48.21">
-            Tuomio on tullut tasangon maalle, Holonille, Jahasalle ja Mefaatille,
+            Tuomio on tullut tasangon maalle, Holonille, Jahasille ja Mefaatille,
           </verse>
           
 
@@ -104600,7 +104600,7 @@
           
 
           <verse osisID="Jer.48.34">
-            Hesbonin parku kuuluu Elaleen, Jahasaan asti, he antavat äänensä kuulua Soarista Horonaimiin, Eglat-Selisijaan asti, sillä Nimrimin vedet ehtyvät erämaaksi.
+            Hesbonin parku kuuluu Elealeen, Jahasiin asti, he antavat äänensä kuulua Soarista Horonaimiin, Eglat-Selisijaan asti, sillä Nimrimin vedet ehtyvät erämaaksi.
           </verse>
           
 
@@ -110340,7 +110340,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Ezek.30.18">
-            Tehafneheessa päivä pimenee, kun minä siellä särjen Egyptin ikeen, ja siinä saa lopun sen ylpeä uhma. Sen itsensä peittää pilvi, ja sen tyttäret menevät vankeuteen.
+            Tahpanhesissa päivä pimenee, kun minä siellä särjen Egyptin ikeen, ja siinä saa lopun sen ylpeä uhma. Sen itsensä peittää pilvi, ja sen tyttäret menevät vankeuteen.
           </verse>
           
 
@@ -117202,7 +117202,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
         </p>        <p>
           <verse osisID="Jonah.1.3">
-            Mutta Joona nousi paetakseen Tarsisiin Herran kasvojen edestä ja meni alas Jaafoon ja löysi laivan, joka oli lähtevä Tarsisiin. Ja hän suoritti laivamaksun ja astui siihen mennäkseen heidän kanssaan Tarsisiin, pois Herran kasvojen edestä.
+            Mutta Joona nousi paetakseen Tarsisiin Herran kasvojen edestä ja meni alas Jafoon ja löysi laivan, joka oli lähtevä Tarsisiin. Ja hän suoritti laivamaksun ja astui siihen mennäkseen heidän kanssaan Tarsisiin, pois Herran kasvojen edestä.
           </verse>
           
 
