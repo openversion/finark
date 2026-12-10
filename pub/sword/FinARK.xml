@@ -4,7 +4,7 @@
   <header>
     <work osisWork="FinARK">
       <title>Pyhä Raamattu</title>
-      <date event="eversion" type="ISO">2026.12.09T19.15.49</date>
+      <date event="eversion" type="ISO">2026.12.10T19.16.35</date>
       <publisher>Seutulan Betania-seurakunta</publisher>
       <type type="OSIS">Bible</type>
       <identifier type="OSIS">Bible.fi.FinARK</identifier>
@@ -3444,7 +3444,7 @@
           
 
           <verse osisID="Gen.25.2">
-            Ja hän synnytti hänelle Simranin ja Joksanin, Medanin ja Midianin, Jisbakin ja Suuahin.
+            Ja hän synnytti hänelle Simranin ja Joksanin, Medanin ja Midianin, Jisbakin ja Suahin.
           </verse>
           
 
@@ -5604,7 +5604,7 @@
           
 
           <verse osisID="Gen.36.41">
-            ruhtinas Oholibama, ruhtinas Ela, ruhtinas Piinon,
+            ruhtinas Oholibama, ruhtinas Ela, ruhtinas Pinon,
           </verse>
           
 
@@ -20955,7 +20955,7 @@
           
 
           <verse osisID="Num.11.34">
-            Ja sen paikan nimeksi pantiin Kibrot-Hattaava, koska sinne haudattiin kansasta ne, jotka olivat antautuneet halunsa valtaan.
+            Ja sen paikan nimeksi pantiin Kibrot-Hattaava (Himon haudat), koska sinne haudattiin kansasta ne, jotka olivat himoinneet.
           </verse>
           
         </p>        <p>
@@ -24905,12 +24905,12 @@
           
 
           <verse osisID="Num.34.9">
-            Sieltä raja lähteköön Sifroniin ja päättyköön Hasar-Eenaniin. Tämä olkoon pohjoisena rajananne.
+            Sieltä raja lähteköön Sifroniin ja päättyköön Hasar-Enaniin. Tämä olkoon pohjoisena rajananne.
           </verse>
           
         </p>        <p>
           <verse osisID="Num.34.10">
-            Ja itäinen rajanne vetäkää Hasar-Eenanista Sefamiin;
+            Ja itäinen rajanne vetäkää Hasar-Enanista Sefamiin;
           </verse>
           
 
@@ -31639,7 +31639,7 @@
           
 
           <verse osisID="Josh.11.17">
-            maan Seiriin päin kohoavasta Sileästä vuoresta aina Baal-Gaadiin saakka, Libanonin laaksoon, Hermonin vuoren juurelle; kaikki heidän kuninkaansa hän sai valtaansa ja löi heidät kuoliaaksi.
+            maan Seiriin päin kohoavasta Sileästä vuoresta aina Baal-Gadiin saakka, Libanonin laaksoon, Hermonin vuoren juurelle; kaikki heidän kuninkaansa hän sai valtaansa ja löi heidät kuoliaaksi.
           </verse>
           
 
@@ -31709,7 +31709,7 @@
           
 
           <verse osisID="Josh.12.7">
-            Ja nämä olivat ne maan kuninkaat, jotka Joosua ja israelilaiset voittivat tällä puolella Jordanin, länsipuolella, Libanonin laaksossa olevasta Baal-Gaadista aina Seiriin päin kohoavaan Sileään vuoreen saakka, ja joiden maan Joosua antoi Israelin sukukuntien omaksi, heidän osastojensa mukaan,
+            Ja nämä olivat ne maan kuninkaat, jotka Joosua ja israelilaiset voittivat tällä puolella Jordanin, länsipuolella, Libanonin laaksossa olevasta Baal-Gadista aina Seiriin päin kohoavaan Sileään vuoreen saakka, ja joiden maan Joosua antoi Israelin sukukuntien omaksi, heidän osastojensa mukaan,
           </verse>
           
 
@@ -31824,7 +31824,7 @@
           
 
           <verse osisID="Josh.13.5">
-            ja gebalilaisten maa ja koko Libanon, auringonnousun puolella, Hermonin vuoren juurella olevasta Baal-Gaadista siihen saakka, mistä mennään Hamatiin.
+            ja gebalilaisten maa ja koko Libanon, auringonnousun puolella, Hermonin vuoren juurella olevasta Baal-Gadista siihen saakka, mistä mennään Hamatiin.
           </verse>
           
 
@@ -32124,12 +32124,12 @@
           
 
           <verse osisID="Josh.15.15">
-            ja lähti sieltä ylös Debirin asukkaita vastaan; mutta Debirin nimi oli muinoin Kirjat-Seefer.
+            ja lähti sieltä ylös Debirin asukkaita vastaan; mutta Debirin nimi oli muinoin Kirjat-Sefer.
           </verse>
           
 
           <verse osisID="Josh.15.16">
-            Silloin Kaleb sanoi: "Joka voittaa ja valloittaa Kirjat-Seeferin, sille minä annan tyttäreni Aksan vaimoksi."
+            Silloin Kaleb sanoi: "Joka voittaa ja valloittaa Kirjat-Seferin, sille minä annan tyttäreni Aksan vaimoksi."
           </verse>
           
 
@@ -32189,7 +32189,7 @@
           
 
           <verse osisID="Josh.15.28">
-            Hasar-Suual, Beerseba ja Bisjotja,
+            Hasar-Sual, Beerseba ja Bisjotja,
           </verse>
           
 
@@ -32234,7 +32234,7 @@
           
         </p>        <p>
           <verse osisID="Josh.15.37">
-            Senan, Hadasa, Migdal-Gaad,
+            Senan, Hadasa, Migdal-Gad,
           </verse>
           
 
@@ -32409,7 +32409,7 @@
           
 
           <verse osisID="Josh.16.8">
-            Tappuahista raja kulkee länteen päin Kaana-puroon ja päättyy mereen. Tämä on efraimilaisten heimon, heidän sukujensa, perintöosa,
+            Tappuahista raja kulkee länteen päin Kaanan purolle ja päättyy mereen. Tämä on efraimilaisten heimon, heidän sukujensa, perintöosa,
           </verse>
           
 
@@ -32469,7 +32469,7 @@
           
 
           <verse osisID="Josh.17.9">
-            Sitten raja laskeutuu Kaana-puroon, puron eteläpuolelle; mutta siellä, Manassen kaupunkien keskellä, olevat kaupungit joutuivat Efraimille. Sitten Manassen raja kulkee puron pohjoispuolelle ja päättyy mereen.
+            Sitten raja laskeutuu Kaanan purolle, puron eteläpuolelle; mutta siellä, Manassen kaupunkien keskellä, olevat kaupungit joutuivat Efraimille. Sitten Manassen raja kulkee puron pohjoispuolelle ja päättyy mereen.
           </verse>
           
 
@@ -32679,7 +32679,7 @@
           
 
           <verse osisID="Josh.19.3">
-            Hasar-Suual, Baala, Esem,
+            Hasar-Sual, Baala, Esem,
           </verse>
           
 
@@ -33691,12 +33691,12 @@
           
         </p>        <p>
           <verse osisID="Judg.1.11">
-            Sieltä hän meni Debirin asukkaita vastaan – Debirin nimi oli muinoin Kirjat-Seefer –
+            Sieltä hän meni Debirin asukkaita vastaan – Debirin nimi oli muinoin Kirjat-Sefer –
           </verse>
           
 
           <verse osisID="Judg.1.12">
-            ja Kaleb sanoi: "Joka voittaa ja valloittaa Kirjat-Seeferin, sille minä annan tyttäreni Aksan vaimoksi."
+            ja Kaleb sanoi: "Joka voittaa ja valloittaa Kirjat-Seferin, sille minä annan tyttäreni Aksan vaimoksi."
           </verse>
           
 
@@ -34711,7 +34711,7 @@
           
 
           <verse osisID="Judg.7.24">
-            Ja Gideon oli lähettänyt sanansaattajia koko Efraimin vuoristoon, sanomaan: "Tulkaa alas midianilaisia vastaan ja vallatkaa heidän tieltään vedet aina Bet-Baaraan asti sekä Jordan." Niin kaikki Efraimin miehet kutsuttiin koolle, ja he valtasivat vedet aina Bet-Baaraan asti sekä Jordanin.
+            Ja Gideon oli lähettänyt sanansaattajia koko Efraimin vuoristoon, sanomaan: "Tulkaa alas midianilaisia vastaan ja vallatkaa heidän tieltään vedet aina Bet-Baraan asti sekä Jordan." Niin kaikki Efraimin miehet kutsuttiin koolle, ja he valtasivat vedet aina Bet-Baraan asti sekä Jordanin.
           </verse>
           
 
@@ -41400,7 +41400,7 @@
           
 
           <verse osisID="1Sam.30.29">
-            Raakalissa, jerahmeelilaisten kaupungeissa, keniläisten kaupungeissa,
+            Rakalissa, jerahmeelilaisten kaupungeissa, keniläisten kaupungeissa,
           </verse>
           
 
@@ -44572,7 +44572,7 @@
           
 
           <verse osisID="2Sam.22.16">
-            Silloin meren syvyydet tulivat näkyviin, maailman perustukset paljastuivat Herran nuhtelusta, hänen vihansa hengen puuskauksesta.
+            Silloin meren uomat tulivat näkyviin, maailman perustukset paljastuivat Herran nuhtelusta, hänen vihansa henkäyksen puuskahduksesta.
           </verse>
           
 
@@ -44912,7 +44912,7 @@
           
 
           <verse osisID="2Sam.23.32">
-            saalbonilainen Eljahba; Bene-Jaasen; Jonatan;
+            saalbonilainen Eljahba; Jasenin pojat; Jonatan;
           </verse>
           
 
@@ -53158,7 +53158,7 @@
           
 
           <verse osisID="1Chr.1.32">
-            Ja Keturan, Abrahamin sivuvaimon, pojat, jotka tämä synnytti, olivat Simran, Joksan, Medan, Midian, Jisbak ja Suuah. Joksanin pojat olivat Saba ja Dedan.
+            Ja Keturan, Abrahamin sivuvaimon, pojat, jotka tämä synnytti, olivat Simran, Joksan, Medan, Midian, Jisbak ja Suah. Joksanin pojat olivat Saba ja Dedan.
           </verse>
           
 
@@ -53258,7 +53258,7 @@
           
 
           <verse osisID="1Chr.1.52">
-            ruhtinas Oholibama, ruhtinas Ela, ruhtinas Piinon,
+            ruhtinas Oholibama, ruhtinas Ela, ruhtinas Pinon,
           </verse>
           
 
@@ -53288,7 +53288,7 @@
           
 
           <verse osisID="1Chr.2.3">
-            Juudan pojat olivat Er, Onan ja Sela; nämä kolme synnytti hänelle Suuahin tytär, kanaanilainen. Mutta Er, Juudan esikoinen, ei ollut otollinen Herran silmissä; siksi hän antoi hänen kuolla.
+            Juudan pojat olivat Er, Onan ja Sela; nämä kolme synnytti hänelle Suahin tytär, kanaanilainen. Mutta Er, Juudan esikoinen, ei ollut otollinen Herran silmissä; siksi hän antoi hänen kuolla.
           </verse>
           
 
@@ -53953,7 +53953,7 @@
           
 
           <verse osisID="1Chr.5.11">
-            Gadilaiset asuivat heidän kanssaan rajakkain Basanin maassa Salkaan saakka:
+            Gadilaiset asuivat heidän rajanaapureinaan Basanin maassa Salkaan saakka:
           </verse>
           
 
@@ -54563,7 +54563,7 @@
           
 
           <verse osisID="1Chr.7.24">
-            Ja hänen tyttärensä oli Seera; tämä rakensi Ala- ja Ylä-Beet-Hooronin sekä Ussen-Seeran.
+            Ja hänen tyttärensä oli Seera; tämä rakensi Ala- ja Ylä-Bet-Horonin sekä Ussen-Seeran.
           </verse>
           
 
@@ -54623,7 +54623,7 @@
           
 
           <verse osisID="1Chr.7.36">
-            Sofahin pojat olivat Suuah, Harnefer, Sual, Beri, Jimra,
+            Sofahin pojat olivat Suah, Harnefer, Sual, Beri, Jimra,
           </verse>
           
 
@@ -54808,7 +54808,7 @@
           
 
           <verse osisID="1Chr.8.32">
-            Ja Miklotille syntyi Simea. Hekin asuivat veljineen Jerusalemissa, rajakkain veljiensä kanssa.
+            Ja Miklotille syntyi Simea. Hekin asuivat Jerusalemissa veljiensä naapureina, yhdessä veljiensä kanssa.
           </verse>
           
 
@@ -54928,12 +54928,12 @@
           
 
           <verse osisID="1Chr.9.15">
-            Bakbakkar, Heres, Gaalal, Mattanja, Miikan poika, joka oli Sikrin poika, joka Asafin poika;
+            Bakbakkar, Heres, Galal, Mattanja, Miikan poika, joka oli Sikrin poika, joka Asafin poika;
           </verse>
           
 
           <verse osisID="1Chr.9.16">
-            Obadja, Semajan poika, joka oli Gaalalin poika, joka Jedutunin poika; ja Berekja, Asan poika, joka oli Elkanan poika, hänen, joka asui netofalaisten kylissä.
+            Obadja, Semajan poika, joka oli Galalin poika, joka Jedutunin poika; ja Berekja, Asan poika, joka oli Elkanan poika, hänen, joka asui netofalaisten kylissä.
           </verse>
           
         </p>        <p>
@@ -54948,7 +54948,7 @@
           
 
           <verse osisID="1Chr.9.19">
-            Mutta Sallumilla, Kooren pojalla, joka oli Ebjasafin poika, joka Korahin poika, ja hänen veljillään, jotka olivat hänen perhekuntaansa – korahilaisilla, oli palvelustehtävänä majan kynnyksien vartioiminen; heidän isänsä olivat näet vartioineet sisäänkäytävää Herran leirissä.
+            Mutta Sallumilla, Koren pojalla, joka oli Ebjasafin poika, joka Korahin poika, ja hänen veljillään, jotka olivat hänen perhekuntaansa – korahilaisilla, oli palvelustehtävänä majan kynnyksien vartioiminen; heidän isänsä olivat näet vartioineet sisäänkäytävää Herran leirissä.
           </verse>
           
 
@@ -55043,7 +55043,7 @@
           
 
           <verse osisID="1Chr.9.38">
-            Ja Mikleotille syntyi Simeam. Hekin asuivat veljineen Jerusalemissa, rajakkain veljiensä kanssa.
+            Ja Mikleotille syntyi Simeam. Hekin asuivat Jerusalemissa veljiensä naapureina, yhdessä veljiensä kanssa.
           </verse>
           
 
@@ -57253,7 +57253,7 @@
         <p>
           
           <verse osisID="1Chr.26.1">
-            Mitä tulee ovenvartijoiden osastoihin, niin oli korahilaisia Meselemja, Kooren poika, Asafin jälkeläisiä.
+            Mitä tulee ovenvartijoiden osastoihin, niin oli korahilaisia Meselemja, Koren poika, Asafin jälkeläisiä.
           </verse>
           
 
@@ -58675,7 +58675,7 @@
           
 
           <verse osisID="2Chr.8.5">
-            Vielä hän linnoitti Ylä-Beet-Hooronin ja Ala-Beet-Hooronin muureilla, porteilla ja salvoilla varustetuiksi kaupungeiksi;
+            Vielä hän linnoitti Ylä-Bet-Horonin ja Ala-Bet-Horonin muureilla, porteilla ja salvoilla varustetuiksi kaupungeiksi;
           </verse>
           
 
@@ -61375,7 +61375,7 @@
           
 
           <verse osisID="2Chr.31.14">
-            Ja leeviläinen Koore, Jimnan poika, joka oli ovenvartijana idän puolella, hoiti Jumalalle annetut vapaaehtoiset lahjat ja Herralle tulevan annin ja korkeasti-pyhien lahjojen suorituksen.
+            Ja leeviläinen Kore, Jimnan poika, joka oli ovenvartijana idän puolella, hoiti Jumalalle annetut vapaaehtoiset lahjat ja Herralle tulevan annin ja korkeasti-pyhien lahjojen suorituksen.
           </verse>
           
 
@@ -62302,7 +62302,7 @@
           
 
           <verse osisID="Ezra.2.19">
-            Haasumin jälkeläisiä kaksisataakaksikymmentäkolme;
+            Hasumin jälkeläisiä kaksisataakaksikymmentäkolme;
           </verse>
           
 
@@ -63537,7 +63537,7 @@
           
 
           <verse osisID="Ezra.10.33">
-            Haasumin jälkeläisiä Mattenai, Mattatta, Sabad, Elifelet, Jeremai, Manasse ja Simei;
+            Hasumin jälkeläisiä Mattenai, Mattatta, Sabad, Elifelet, Jeremai, Manasse ja Simei;
           </verse>
           
 
@@ -64359,7 +64359,7 @@
           
 
           <verse osisID="Neh.7.22">
-            Haasumin jälkeläisiä kolmesataakaksikymmentäkahdeksan;
+            Hasumin jälkeläisiä kolmesataakaksikymmentäkahdeksan;
           </verse>
           
 
@@ -65194,7 +65194,7 @@
           
 
           <verse osisID="Neh.11.17">
-            ja Mattanja, Miikan poika, joka oli Sabdin poika, joka Asafin, ensimmäisen johtajan, poika, joka rukoiltaessa aloitti kiitosvirren, ja Bakbukja, hänen veljistään toinen, ja Abda, Sammuan poika, joka oli Gaalalin poika, joka Jedutunin poika.
+            ja Mattanja, Miikan poika, joka oli Sabdin poika, joka Asafin, ensimmäisen johtajan, poika, joka rukoiltaessa aloitti kiitosvirren, ja Bakbukja, hänen veljistään toinen, ja Abda, Sammuan poika, joka oli Galalin poika, joka Jedutunin poika.
           </verse>
           
 
@@ -67428,7 +67428,7 @@
           
         </p>        <p>
           <verse osisID="Job.8.2">
-            "Kuinka kauan sinä senkaltaisia haastat ja suusi puheet ovat kuin raju myrsky?
+            "Kuinka kauan sinä näitä puhut ja suusi puheet ovat väkevä tuuli?
           </verse>
           
 
@@ -68168,12 +68168,12 @@
           
 
           <verse osisID="Job.13.21">
-            ota pois kätesi minun päältäni, ja älköön kauhusi minua pelottako;
+            ota pois kätesi minun päältäni, älköönkä kauhusi minua pelottako.
           </verse>
           
 
           <verse osisID="Job.13.22">
-            sitten haasta, niin minä vastaan, tai minä puhun, ja vastaa sinä minulle.
+            Sitten haasta, niin minä vastaan, tai minä puhun, ja vastaa sinä minulle.
           </verse>
           
 
@@ -68473,7 +68473,7 @@
           
 
           <verse osisID="Job.15.30">
-            Ei hän pääse pimeydestä; tulen liekki kuivuttaa hänen vesansa, ja hän hukkuu hänen suunsa henkäyksestä.
+            Ei hän pääse pimeydestä; tulen liekki kuivattaa hänen vesansa, ja hän hukkuu hänen suunsa henkäyksestä.
           </verse>
           
 
@@ -73200,7 +73200,7 @@
           
 
           <verse osisID="Ps.18.15">
-            Silloin vetten syvyydet tulivat näkyviin, ja maailman perustukset paljastuivat sinun nuhtelustasi, Herra, sinun vihasi hengen puuskauksesta.
+            Silloin vetten uomat tulivat näkyviin, ja maailman perustukset paljastuivat sinun nuhtelustasi, Herra, sinun vihasi henkäyksen puuskahduksesta.
           </verse>
           
 
@@ -86282,7 +86282,7 @@
           
 
           <verse osisID="Prov.8.7">
-            sillä totuutta minun suuni haastaa, ja jumalattomuus on minun huulilleni kauhistus.
+            sillä totuutta minun suuni puhuu, ja jumalattomuus on minun huulilleni kauhistus.
           </verse>
           
 
@@ -87757,7 +87757,7 @@
           
 
           <verse osisID="Prov.17.22">
-            Terveydeksi on iloinen sydän, mutta murtunut mieli kuivuttaa luut.
+            Terveydeksi on iloinen sydän, mutta murtunut mieli kuivattaa luut.
           </verse>
           
 
@@ -88722,7 +88722,7 @@
           
 
           <verse osisID="Prov.24.2">
-            Sillä heidän mielensä miettii väkivaltaa, ja turmiota haastavat heidän huulensa.
+            Sillä väkivaltaa hautoo heidän sydämensä, ja pahuutta puhuvat heidän huulensa.
           </verse>
           
 
@@ -94718,7 +94718,7 @@
           
 
           <verse osisID="Isa.30.5">
-            joutuvat kaikki häpeään kansan tähden, josta heillä ei ole hyötyä – ei apua, ei hyötyä, vaan häpeätä ja pilkkaa.
+            joutuvat kaikki häpeään kansan tähden, josta heillä ei ole hyötyä – ei apua, ei hyötyä, vaan häpeää ja pilkkaa.
           </verse>
           
         </p>        <p>
@@ -98223,7 +98223,7 @@
           
 
           <verse osisID="Isa.64.4">
-            Ei ole ikiajoista kuultu, ei ole korviin tullut, ei ole silmä nähnyt muuta Jumalaa, paitsi sinut, joka senkaltaisia tekisi häntä odottavalle.
+            Eikä ikiajoista asti ole kuultu, ei korvin kuultu, eikä silmä ole nähnyt muuta Jumalaa kuin sinut, joka toimii häntä odottavan hyväksi.
           </verse>
           
 
@@ -102495,7 +102495,7 @@
           
 
           <verse osisID="Jer.31.19">
-            Sillä käännyttyäni minä kadun, ja päästyäni ymmärrykseen minä lyön lanteeseeni. Minä häpeän, tunnen häpeätä, sillä minä kannan nuoruuteni pilkkaa.'
+            Sillä käännyttyäni minä kadun, ja päästyäni ymmärrykseen minä lyön lanteeseeni. Minä häpeän, tunnen häpeää, sillä minä kannan nuoruuteni pilkkaa.'
           </verse>
           
 
@@ -111215,7 +111215,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Ezek.36.32">
-            En minä teidän tähtenne sitä tee, sanoo Herra, Herra: se olkoon teille tiettävä. Hävetkää ja tuntekaa häpeätä vaelluksenne tähden, te Israelin heimo.
+            En minä teidän tähtenne sitä tee, sanoo Herra, Herra. Tietäkää se. Hävetkää ja tuntekaa häpeää vaelluksenne tähden, te Israelin heimo.
           </verse>
           
         </p>        <p>
@@ -112835,7 +112835,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
         <p>
           
           <verse osisID="Ezek.48.1">
-            "Ja nämä ovat sukukuntien nimet: Pohjois-äärellä, pitkin Hetlonin tien vartta siihen asti, mistä mennään Hamatiin, ja siitä Hasar-Eenaniin – Damaskoksen alue jää pohjoiseen Hamatin sivulle –; tämä tulee hänelle idän puolelta lännen puolelle asti: Dan, yksi osa.
+            "Ja nämä ovat sukukuntien nimet: pohjoisimmasta päästä Hetlonin tien vartta sinne, mistä mennään Hamatiin, ja siitä Hasar-Enaniin – Damaskoksen alue jää pohjoiseen Hamatin vierelle; tämä tulee hänelle idän puolelta lännen puolelle asti: Dan, yksi osa.
           </verse>
           
         </p>        <p>
@@ -115159,7 +115159,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Hos.4.18">
-            Kun heidän juopottelunsa on lopussa, he harjoittavat törkeätä haureutta. Ne, jotka ovat hänen kilpensä, rakastavat häpeätä.
+            Kun heidän juopottelunsa on lopussa, he harjoittavat törkeää haureutta. Ne, jotka ovat hänen kilpensä, rakastavat häpeää.
           </verse>
           
 
@@ -118403,7 +118403,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Hab.2.10">
-            Sinä olet neuvoillasi tuottanut häpeätä huoneellesi, tuhoamalla paljon kansoja, ja olet oman henkesi rikkonut.
+            Sinä olet neuvoillasi tuottanut häpeää huoneellesi, tuhoamalla paljon kansoja, ja olet oman henkesi rikkonut.
           </verse>
           
 
@@ -118760,7 +118760,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Zeph.3.5">
-            Herra on vanhurskas sen keskellä, hän ei tee väärin. Joka aamu hän tuo valoon oikeutensa, ei se tulematta jää. Mutta väärintekijä ei tunne häpeätä.
+            Herra on vanhurskas sen keskellä, hän ei tee väärin. Joka aamu hän tuo valoon oikeutensa, ei se tulematta jää. Mutta väärintekijä ei tunne häpeää.
           </verse>
           
 
@@ -140373,7 +140373,7 @@ eivätkä vaeltaneet minun käskyjeni mukaan.
           
 
           <verse osisID="Acts.4.10">
-            niin olkoon teille kaikille ja koko Israelin kansalle tiettävä, että Jeesuksen Kristuksen, Nasaretilaisen, nimen voimasta, hänen, jonka te ristiinnaulitsitte, mutta jonka Jumala herätti kuolleista, hänen ansiostaan tämä seisoo teidän edessänne terveenä.
+            niin olkoon teille kaikille ja koko Israelin kansalle tiettävä, että Jeesuksen Kristuksen, Nasaretilaisen, nimessä – hänen, jonka te ristiinnaulitsitte, jonka Jumala herätti kuolleista – hänen kauttaan tämä seisoo teidän edessänne terveenä.
           </verse>
           
 
